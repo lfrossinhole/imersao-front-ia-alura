@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <button class="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro"
+            aria-pressed="false"></button>
+        <header>
+            <h1>Quem está assistindo?</h1>
+        </header>
+
+        <section aria-label="Perfis disponíveis">
+            <ul class="profiles">
+                <!-- Perfil 1 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Acessar perfil 1">
+                        <img src="./assets/perfil-1.jpg"
+                            alt="Personagem de animação stop-motion com cartola em um cenário gótico e lúdico com escadarias e velas.">
+                    </a>
+                    <p>Luis</p>
+                </li>
+                <!-- Perfil 2 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Acessar perfil 2">
+                        <img src="./assets/perfil-2.jpg"
+                            alt="Boné de tecido jeans azul escuro centralizado contra um fundo azul vibrante e uniforme.">
+                    </a>
+                    <p>Guilherme</p>
+                </li>
+                <!-- Perfil 3 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Acessar perfil 3">
+                        <img src="./assets/perfil-3.jpg"
+                            alt="Jovem de óculos sorrindo em uma vila rural clássica enquanto segura um pequeno Kodama.">
+                    </a>
+                    <p>Lucas</p>
+                </li>
+                <!-- Perfil 4 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Acessar perfil 4">
+                        <img src="./assets/perfil-4.jpg"
+                            alt="Personagem de boné verde em um vale bucólico com um Kodama escondido na árvore.">
+                    </a>
+                    <p>Gabriel</p>
+                </li>
+
+            </ul>
+            <div class="manage-profiles-container">
+                <button class="manage-profiles-btn" type="button" aria-label="Gerenciar perfis">GERENCIAR PERFIS</button>
+            </div>
+        </section>
+    </main>
+    <script src="js/light-mode.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
